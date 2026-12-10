@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-8f6052f7d471c8a305",
+    "school": "[资讯]教师招聘|合肥新桥中学2027年教师招聘公告 - 辽宁师范大学就业信息网",
+    "city": "合肥",
+    "district": "待核实",
+    "sector": "待核实",
+    "stage": "待核实",
+    "role": "教师招聘公告（是否含数学岗位待核实）",
+    "places": "未公布",
+    "fit": "D",
+    "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+    "note": "自动检索摘要：[资讯]教师招聘|合肥新桥中学2027年教师招聘公告 辽宁师范大学就业信息网",
+    "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9leDFXWVJ2YmV1ZTdFRXVJcTB6WHRUV1FMN1JOa1VCaXNCbVoyUjBTcEM0dXpFdUNzT05QRlVtTm5ZenAxM2RBa0VvWDRZLTBSZmFyOVRtQ0NtM2tjdVl1ZURmQ0xvR2M?oc=5",
+    "apply": "",
+    "email": "",
+    "phone": "",
+    "date": "2026-12-11",
+    "deadline": "",
+    "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+    "source_type": "RSS自动检索·未经人工核验",
+    "discovery_evidence": {
+      "math_in_snippet": false,
+      "city_in_snippet": true,
+      "publication_date_known": true
+    },
+    "origin": "rss",
+    "verified_at": "",
+    "first_seen": "2026-12-10T19:52:52+00:00",
+    "last_seen": "2026-12-10T19:52:52+00:00"
+  },
+  {
     "id": "rss-3fd6c05cf8e0f0b2f9",
     "school": "2026年元宝山区第二次“绿色通道”引进教师公告 - 元宝山区人民政府",
     "city": "上海",
@@ -27,7 +57,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-09T18:01:29+00:00",
-    "last_seen": "2026-12-09T18:01:29+00:00"
+    "last_seen": "2026-12-10T19:52:52+00:00"
   },
   {
     "id": "rss-a92ec787d63caea7a6",
@@ -117,7 +147,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-29T10:57:17+00:00",
-    "last_seen": "2026-12-09T18:01:29+00:00"
+    "last_seen": "2026-12-10T19:52:52+00:00"
   },
   {
     "id": "rss-433deec4166016bbf4",
@@ -147,7 +177,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-25T09:13:25+00:00",
-    "last_seen": "2026-12-08T15:40:06+00:00"
+    "last_seen": "2026-12-10T19:52:52+00:00"
   },
   {
     "id": "rss-81911f811519e35498",
@@ -327,7 +357,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-18T05:45:33+00:00",
-    "last_seen": "2026-12-09T18:01:29+00:00"
+    "last_seen": "2026-12-10T19:52:52+00:00"
   },
   {
     "id": "rss-dba496ab93527ce905",
