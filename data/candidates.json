@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-e13be527bfbe9e9ba7",
+    "school": "普陀区教育系统2027年公开招聘教师简章 - 上海普陀",
+    "city": "上海",
+    "district": "待核实",
+    "sector": "待核实",
+    "stage": "待核实",
+    "role": "教师招聘公告（是否含数学岗位待核实）",
+    "places": "未公布",
+    "fit": "D",
+    "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+    "note": "自动检索摘要：普陀区教育系统2027年公开招聘教师简章 上海普陀",
+    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhNWHE4SGdEaWlrUVJuUXV4d1UzNmliMldaems2cGNUM1FVcWFZLVFwbkxpRGloT2FoemNLQ3lkd2tOY2NsOEQ3cEQ3YXB5dXA4UWo1WlRTdFpFLUxqV2FhYkQ1eFNxcEtDMjR6b2gxM28zQ3g4RlZtRWdXemdTRFdLRDlnNzZVVFdrX2xDZ1BkU0lQYkdTdk03UVh4UQ?oc=5",
+    "apply": "",
+    "email": "",
+    "phone": "",
+    "date": "2026-12-11",
+    "deadline": "",
+    "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+    "source_type": "RSS自动检索·未经人工核验",
+    "discovery_evidence": {
+      "math_in_snippet": false,
+      "city_in_snippet": true,
+      "publication_date_known": true
+    },
+    "origin": "rss",
+    "verified_at": "",
+    "first_seen": "2026-12-12T19:48:14+00:00",
+    "last_seen": "2026-12-12T19:48:14+00:00"
+  },
+  {
     "id": "rss-8f6052f7d471c8a305",
     "school": "[资讯]教师招聘|合肥新桥中学2027年教师招聘公告 - 辽宁师范大学就业信息网",
     "city": "合肥",
@@ -57,7 +87,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-09T18:01:29+00:00",
-    "last_seen": "2026-12-11T21:02:03+00:00"
+    "last_seen": "2026-12-12T19:48:14+00:00"
   },
   {
     "id": "rss-a92ec787d63caea7a6",
@@ -147,7 +177,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-29T10:57:17+00:00",
-    "last_seen": "2026-12-11T21:02:03+00:00"
+    "last_seen": "2026-12-12T19:48:14+00:00"
   },
   {
     "id": "rss-433deec4166016bbf4",
@@ -177,7 +207,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-25T09:13:25+00:00",
-    "last_seen": "2026-12-11T21:02:03+00:00"
+    "last_seen": "2026-12-12T19:48:14+00:00"
   },
   {
     "id": "rss-81911f811519e35498",
@@ -357,7 +387,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-18T05:45:33+00:00",
-    "last_seen": "2026-12-11T21:02:03+00:00"
+    "last_seen": "2026-12-12T19:48:14+00:00"
   },
   {
     "id": "rss-dba496ab93527ce905",

@@ -1,48 +1,67 @@
 {
   "status": {
-    "last_run": "2026-12-11T21:02:03+00:00",
-    "last_successful_search": "2026-12-11T21:02:03+00:00",
-    "successful_feeds": 28,
-    "failed_feeds": 4,
-    "new_candidates": 0,
-    "total_candidates": 14,
-    "raw_search_hits": 431,
-    "relevant_hits": 4,
+    "last_run": "2026-12-12T19:48:14+00:00",
+    "last_successful_search": "2026-12-12T19:48:14+00:00",
+    "successful_feeds": 32,
+    "failed_feeds": 0,
+    "new_candidates": 1,
+    "total_candidates": 15,
+    "raw_search_hits": 498,
+    "relevant_hits": 5,
     "rejection_counts": {
-      "missing_recruitment": 102,
-      "missing_city": 140,
-      "older_than_180_days": 146,
-      "not_job_notice": 27,
-      "missing_math_or_teacher_notice": 2,
-      "missing_school": 10
+      "missing_city": 126,
+      "not_job_notice": 28,
+      "older_than_180_days": 219,
+      "missing_recruitment": 99,
+      "missing_math_or_teacher_notice": 4,
+      "missing_school": 10,
+      "short_title": 7
     },
     "duplicate_hits": 0,
     "curated_duplicate_hits": 0,
-    "empty_feeds": 4,
+    "empty_feeds": 6,
     "feeds": [
       {
         "engine": "bing",
         "city": "上海",
-        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
-        "hits": 10
-      },
-      {
-        "engine": "bing",
-        "city": "上海",
-        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E5%88%9D%E4%B8%AD%20%E9%AB%98%E4%B8%AD",
-        "hits": 10
+        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98%20%E5%85%AC%E5%91%8A",
+        "hits": 7
       },
       {
         "engine": "bing",
         "city": "上海",
         "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
-        "hits": 10
+        "hits": 7
       },
       {
         "engine": "bing",
         "city": "上海",
-        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98%20%E5%85%AC%E5%91%8A",
-        "hits": 10
+        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E5%88%9D%E4%B8%AD%20%E9%AB%98%E4%B8%AD",
+        "hits": 7
+      },
+      {
+        "engine": "bing",
+        "city": "上海",
+        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
+        "hits": 7
+      },
+      {
+        "engine": "bing",
+        "city": "上海",
+        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%20site%3Aedu.sh.gov.cn",
+        "hits": 7
+      },
+      {
+        "engine": "bing",
+        "city": "上海",
+        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E4%B8%AD%E8%81%8C%20%E9%AB%98%E8%81%8C%20%E4%B8%93%E4%BB%BB%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
+        "hits": 7
+      },
+      {
+        "engine": "google_news",
+        "city": "上海",
+        "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E6%B5%B7%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 5
       },
       {
         "engine": "google_news",
@@ -53,20 +72,8 @@
       {
         "engine": "google_news",
         "city": "上海",
-        "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E6%B5%B7%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-        "hits": 6
-      },
-      {
-        "engine": "bing",
-        "city": "上海",
-        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E4%B8%AD%E8%81%8C%20%E9%AB%98%E8%81%8C%20%E4%B8%93%E4%BB%BB%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
-        "hits": 10
-      },
-      {
-        "engine": "bing",
-        "city": "上海",
-        "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%20site%3Aedu.sh.gov.cn",
-        "hits": 10
+        "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E6%B5%B7%202027%20%E6%95%B0%E5%AD%A6%20%E4%B8%AD%E8%81%8C%20%E9%AB%98%E8%81%8C%20%E4%B8%93%E4%BB%BB%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 0
       },
       {
         "engine": "google_news",
@@ -78,24 +85,18 @@
         "engine": "bing",
         "city": "上海",
         "url": "https://www.bing.com/search?format=rss&q=%E4%B8%8A%E6%B5%B7%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%202027%20site%3Agov.cn",
-        "hits": 10
+        "hits": 7
       },
       {
-        "engine": "bing",
+        "engine": "google_news",
         "city": "上海",
-        "url": "https://www.bing.com/search?format=rss&q=%E6%B5%A6%E4%B8%9C%20%E5%AE%9D%E5%B1%B1%20%E9%97%B5%E8%A1%8C%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98",
-        "hits": 10
+        "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E6%B5%B7%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 47
       },
       {
         "engine": "bing",
         "city": "合肥",
         "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98%20%E5%85%AC%E5%91%8A",
-        "hits": 10
-      },
-      {
-        "engine": "bing",
-        "city": "合肥",
-        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
         "hits": 10
       },
       {
@@ -106,14 +107,26 @@
       },
       {
         "engine": "bing",
+        "city": "上海",
+        "url": "https://www.bing.com/search?format=rss&q=%E6%B5%A6%E4%B8%9C%20%E5%AE%9D%E5%B1%B1%20%E9%97%B5%E8%A1%8C%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98",
+        "hits": 10
+      },
+      {
+        "engine": "google_news",
+        "city": "上海",
+        "url": "https://news.google.com/rss/search?q=%E6%B5%A6%E4%B8%9C%20%E5%AE%9D%E5%B1%B1%20%E9%97%B5%E8%A1%8C%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 0
+      },
+      {
+        "engine": "bing",
         "city": "合肥",
-        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
+        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
         "hits": 10
       },
       {
         "engine": "bing",
         "city": "合肥",
-        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E5%88%9D%E4%B8%AD%20%E9%AB%98%E4%B8%AD",
+        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
         "hits": 10
       },
       {
@@ -121,6 +134,12 @@
         "city": "合肥",
         "url": "https://news.google.com/rss/search?q=%E5%90%88%E8%82%A5%20%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98%20%E5%85%AC%E5%91%8A&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
         "hits": 4
+      },
+      {
+        "engine": "bing",
+        "city": "合肥",
+        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%202027%20%E6%95%B0%E5%AD%A6%20%E6%95%99%E5%B8%88%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E5%88%9D%E4%B8%AD%20%E9%AB%98%E4%B8%AD",
+        "hits": 10
       },
       {
         "engine": "google_news",
@@ -135,27 +154,15 @@
         "hits": 10
       },
       {
-        "engine": "bing",
-        "city": "合肥",
-        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%202027%20site%3Agov.cn",
-        "hits": 10
-      },
-      {
         "engine": "google_news",
         "city": "合肥",
         "url": "https://news.google.com/rss/search?q=%E5%90%88%E8%82%A5%202027%E5%B1%8A%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
         "hits": 0
       },
       {
-        "engine": "google_news",
-        "city": "上海",
-        "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E6%B5%B7%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%202027%20site%3Agov.cn&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-        "hits": 100
-      },
-      {
         "engine": "bing",
         "city": "合肥",
-        "url": "https://www.bing.com/search?format=rss&q=%E8%82%A5%E8%A5%BF%20%E8%82%A5%E4%B8%9C%20%E9%95%BF%E4%B8%B0%202027%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
+        "url": "https://www.bing.com/search?format=rss&q=%E5%90%88%E8%82%A5%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%202027%20site%3Agov.cn",
         "hits": 10
       },
       {
@@ -165,10 +172,10 @@
         "hits": 0
       },
       {
-        "engine": "google_news",
+        "engine": "bing",
         "city": "合肥",
-        "url": "https://news.google.com/rss/search?q=%E5%90%88%E8%82%A5%202027%20%E6%95%B0%E5%AD%A6%20%E4%B8%AD%E8%81%8C%20%E9%AB%98%E8%81%8C%20%E4%B8%93%E4%BB%BB%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-        "hits": 0
+        "url": "https://www.bing.com/search?format=rss&q=%E8%82%A5%E8%A5%BF%20%E8%82%A5%E4%B8%9C%20%E9%95%BF%E4%B8%B0%202027%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98",
+        "hits": 7
       },
       {
         "engine": "bing",
@@ -179,8 +186,26 @@
       {
         "engine": "google_news",
         "city": "合肥",
+        "url": "https://news.google.com/rss/search?q=%E5%90%88%E8%82%A5%202027%20%E6%95%B0%E5%AD%A6%20%E4%B8%AD%E8%81%8C%20%E9%AB%98%E8%81%8C%20%E4%B8%93%E4%BB%BB%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 0
+      },
+      {
+        "engine": "google_news",
+        "city": "合肥",
         "url": "https://news.google.com/rss/search?q=%E8%82%A5%E8%A5%BF%20%E8%82%A5%E4%B8%9C%20%E9%95%BF%E4%B8%B0%202027%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%20%E6%8B%9B%E8%81%98&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
         "hits": 0
+      },
+      {
+        "engine": "google_news",
+        "city": "合肥",
+        "url": "https://news.google.com/rss/search?q=%E5%90%88%E8%82%A5%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%202027%20site%3Agov.cn&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 45
+      },
+      {
+        "engine": "google_news",
+        "city": "上海",
+        "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E6%B5%B7%20%E6%95%B0%E5%AD%A6%E6%95%99%E5%B8%88%202027%20site%3Agov.cn&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+        "hits": 100
       },
       {
         "engine": "google_news",
@@ -190,12 +215,7 @@
       }
     ],
     "discovery_health": "leads_found",
-    "issues": [
-      "google_news/上海: HTTPError: HTTP Error 429: Too Many Requests",
-      "google_news/上海: HTTPError: HTTP Error 429: Too Many Requests",
-      "google_news/上海: HTTPError: HTTP Error 429: Too Many Requests",
-      "google_news/合肥: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
+    "issues": [],
     "mode": "rss_daily_discovery",
     "curated_snapshot": "2026-10-17"
   },
@@ -960,6 +980,36 @@
       "origin": "curated"
     },
     {
+      "id": "rss-e13be527bfbe9e9ba7",
+      "school": "普陀区教育系统2027年公开招聘教师简章 - 上海普陀",
+      "city": "上海",
+      "district": "待核实",
+      "sector": "待核实",
+      "stage": "待核实",
+      "role": "教师招聘公告（是否含数学岗位待核实）",
+      "places": "未公布",
+      "fit": "D",
+      "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+      "note": "自动检索摘要：普陀区教育系统2027年公开招聘教师简章 上海普陀",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhNWHE4SGdEaWlrUVJuUXV4d1UzNmliMldaems2cGNUM1FVcWFZLVFwbkxpRGloT2FoemNLQ3lkd2tOY2NsOEQ3cEQ3YXB5dXA4UWo1WlRTdFpFLUxqV2FhYkQ1eFNxcEtDMjR6b2gxM28zQ3g4RlZtRWdXemdTRFdLRDlnNzZVVFdrX2xDZ1BkU0lQYkdTdk03UVh4UQ?oc=5",
+      "apply": "",
+      "email": "",
+      "phone": "",
+      "date": "2026-12-11",
+      "deadline": "",
+      "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+      "source_type": "RSS自动检索·未经人工核验",
+      "discovery_evidence": {
+        "math_in_snippet": false,
+        "city_in_snippet": true,
+        "publication_date_known": true
+      },
+      "origin": "rss",
+      "verified_at": "",
+      "first_seen": "2026-12-12T19:48:14+00:00",
+      "last_seen": "2026-12-12T19:48:14+00:00"
+    },
+    {
       "id": "rss-8f6052f7d471c8a305",
       "school": "[资讯]教师招聘|合肥新桥中学2027年教师招聘公告 - 辽宁师范大学就业信息网",
       "city": "合肥",
@@ -1017,7 +1067,7 @@
       "origin": "rss",
       "verified_at": "",
       "first_seen": "2026-12-09T18:01:29+00:00",
-      "last_seen": "2026-12-11T21:02:03+00:00"
+      "last_seen": "2026-12-12T19:48:14+00:00"
     },
     {
       "id": "rss-a92ec787d63caea7a6",
@@ -1107,7 +1157,7 @@
       "origin": "rss",
       "verified_at": "",
       "first_seen": "2026-10-29T10:57:17+00:00",
-      "last_seen": "2026-12-11T21:02:03+00:00"
+      "last_seen": "2026-12-12T19:48:14+00:00"
     },
     {
       "id": "rss-433deec4166016bbf4",
@@ -1137,7 +1187,7 @@
       "origin": "rss",
       "verified_at": "",
       "first_seen": "2026-10-25T09:13:25+00:00",
-      "last_seen": "2026-12-11T21:02:03+00:00"
+      "last_seen": "2026-12-12T19:48:14+00:00"
     },
     {
       "id": "rss-81911f811519e35498",
@@ -1317,7 +1367,7 @@
       "origin": "rss",
       "verified_at": "",
       "first_seen": "2026-10-18T05:45:33+00:00",
-      "last_seen": "2026-12-11T21:02:03+00:00"
+      "last_seen": "2026-12-12T19:48:14+00:00"
     },
     {
       "id": "rss-dba496ab93527ce905",
