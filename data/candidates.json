@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-82734d65504071638f",
+    "school": "师资招聘| 2027年长宁区教育系统教师招聘公告_上观新闻 - 上观新闻",
+    "city": "上海",
+    "district": "待核实",
+    "sector": "待核实",
+    "stage": "待核实",
+    "role": "教师招聘公告（是否含数学岗位待核实）",
+    "places": "未公布",
+    "fit": "D",
+    "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+    "note": "自动检索摘要：师资招聘| 2027年长宁区教育系统教师招聘公告_上观新闻 上观新闻",
+    "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wMHYwOWpCRzhFN2ZWUk14ZzJQcG11Tmg2VzNfUG1rT1lGenRaTEFKc1V0RTZKWjFRakhjaEpNYmIxNmxoR25SQUsyeTM4N25MYXJDRERlVFY?oc=5",
+    "apply": "",
+    "email": "",
+    "phone": "",
+    "date": "2026-12-18",
+    "deadline": "",
+    "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+    "source_type": "RSS自动检索·未经人工核验",
+    "discovery_evidence": {
+      "math_in_snippet": false,
+      "city_in_snippet": true,
+      "publication_date_known": true
+    },
+    "origin": "rss",
+    "verified_at": "",
+    "first_seen": "2026-12-19T10:09:11+00:00",
+    "last_seen": "2026-12-19T10:09:11+00:00"
+  },
+  {
     "id": "rss-e4937348a9f63c5045",
     "school": "2027年松江区教育系统第一批教师招聘公告发布，今起报名 - 凤凰网",
     "city": "上海",
@@ -57,7 +87,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-12T19:48:14+00:00",
-    "last_seen": "2026-12-14T21:09:09+00:00"
+    "last_seen": "2026-12-19T10:09:11+00:00"
   },
   {
     "id": "rss-8f6052f7d471c8a305",
@@ -117,7 +147,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-09T18:01:29+00:00",
-    "last_seen": "2026-12-18T10:38:54+00:00"
+    "last_seen": "2026-12-19T10:09:11+00:00"
   },
   {
     "id": "rss-a92ec787d63caea7a6",
@@ -207,7 +237,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-29T10:57:17+00:00",
-    "last_seen": "2026-12-18T10:38:54+00:00"
+    "last_seen": "2026-12-19T10:09:11+00:00"
   },
   {
     "id": "rss-433deec4166016bbf4",
@@ -417,7 +447,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-18T05:45:33+00:00",
-    "last_seen": "2026-12-18T10:38:54+00:00"
+    "last_seen": "2026-12-19T10:09:11+00:00"
   },
   {
     "id": "rss-dba496ab93527ce905",
