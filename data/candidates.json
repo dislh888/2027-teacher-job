@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-6b6218d0042afacd4c",
+    "school": "【招聘动态】上海宋庆龄学校招聘语文教师、数学教师、物理教师、历史教师等岗位 - 新浪财经",
+    "city": "上海",
+    "district": "待核实",
+    "sector": "待核实",
+    "stage": "待核实",
+    "role": "数学教师相关招聘线索（岗位待确认）",
+    "places": "未公布",
+    "fit": "D",
+    "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+    "note": "自动检索摘要：【招聘动态】上海宋庆龄学校招聘语文教师、数学教师、物理教师、历史教师等岗位 新浪财经",
+    "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbGVoRnRMV3pvVWdNS2d5RU9BLVpTOWlOemJEMkhHYnAzVjlVbTR3QTREWDBYWjRkY3hUY0UyTWw4UHRmbUMyWjhJVGFjNGU1ZnNZYWlrd1p6TzNFOElQZHJVS01jdk5EWEFRVG8yelJSTzlCVGM1UlpTUnBlNUYzYXc2Smx1X1U?oc=5",
+    "apply": "",
+    "email": "",
+    "phone": "",
+    "date": "2026-12-22",
+    "deadline": "",
+    "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+    "source_type": "RSS自动检索·未经人工核验",
+    "discovery_evidence": {
+      "math_in_snippet": true,
+      "city_in_snippet": true,
+      "publication_date_known": true
+    },
+    "origin": "rss",
+    "verified_at": "",
+    "first_seen": "2026-12-23T11:38:21+00:00",
+    "last_seen": "2026-12-23T11:38:21+00:00"
+  },
+  {
     "id": "rss-82734d65504071638f",
     "school": "师资招聘| 2027年长宁区教育系统教师招聘公告_上观新闻 - 上观",
     "city": "上海",
@@ -87,7 +117,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-12T19:48:14+00:00",
-    "last_seen": "2026-12-21T11:59:04+00:00"
+    "last_seen": "2026-12-23T11:38:21+00:00"
   },
   {
     "id": "rss-8f6052f7d471c8a305",
@@ -237,7 +267,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-29T10:57:17+00:00",
-    "last_seen": "2026-12-22T11:46:31+00:00"
+    "last_seen": "2026-12-23T11:38:21+00:00"
   },
   {
     "id": "rss-433deec4166016bbf4",
@@ -447,7 +477,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-18T05:45:33+00:00",
-    "last_seen": "2026-12-22T11:46:31+00:00"
+    "last_seen": "2026-12-23T11:38:21+00:00"
   },
   {
     "id": "rss-dba496ab93527ce905",
