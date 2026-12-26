@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-c84dba076caaddc353",
+    "school": "上海黄浦区教育系统教师招聘公告 - 凤凰网",
+    "city": "上海",
+    "district": "待核实",
+    "sector": "待核实",
+    "stage": "待核实",
+    "role": "教师招聘公告（是否含数学岗位待核实）",
+    "places": "未公布",
+    "fit": "D",
+    "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+    "note": "自动检索摘要：上海黄浦区教育系统教师招聘公告 凤凰网",
+    "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yc1JtOUpHN1BHdjlENnNlbG4zUy1jVGUweDZ6LUQwOWJaNnBtTFNZQVotOHhLeGROc3hja0JMZUs0QzVWRkdhRlNFdW0?oc=5",
+    "apply": "",
+    "email": "",
+    "phone": "",
+    "date": "2026-12-24",
+    "deadline": "",
+    "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+    "source_type": "RSS自动检索·未经人工核验",
+    "discovery_evidence": {
+      "math_in_snippet": false,
+      "city_in_snippet": true,
+      "publication_date_known": true
+    },
+    "origin": "rss",
+    "verified_at": "",
+    "first_seen": "2026-12-26T11:05:22+00:00",
+    "last_seen": "2026-12-26T11:05:22+00:00"
+  },
+  {
     "id": "rss-a77fffc0e4dfafd13b",
     "school": "【招聘动态】2027年上海市黄浦区教育系统教师招聘公告 - 搜狐网",
     "city": "上海",
@@ -57,7 +87,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-25T11:38:27+00:00",
-    "last_seen": "2026-12-25T11:38:27+00:00"
+    "last_seen": "2026-12-26T11:05:22+00:00"
   },
   {
     "id": "rss-5512b2dfd0ed439325",
@@ -117,7 +147,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-24T11:41:20+00:00",
-    "last_seen": "2026-12-25T11:38:27+00:00"
+    "last_seen": "2026-12-26T11:05:22+00:00"
   },
   {
     "id": "rss-6b6218d0042afacd4c",
@@ -147,7 +177,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-23T11:38:21+00:00",
-    "last_seen": "2026-12-25T11:38:27+00:00"
+    "last_seen": "2026-12-26T11:05:22+00:00"
   },
   {
     "id": "rss-82734d65504071638f",
@@ -237,7 +267,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-12T19:48:14+00:00",
-    "last_seen": "2026-12-25T11:38:27+00:00"
+    "last_seen": "2026-12-26T11:05:22+00:00"
   },
   {
     "id": "rss-8f6052f7d471c8a305",
@@ -387,7 +417,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-29T10:57:17+00:00",
-    "last_seen": "2026-12-25T11:38:27+00:00"
+    "last_seen": "2026-12-26T11:05:22+00:00"
   },
   {
     "id": "rss-433deec4166016bbf4",
@@ -597,7 +627,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-18T05:45:33+00:00",
-    "last_seen": "2026-12-25T11:38:27+00:00"
+    "last_seen": "2026-12-26T11:05:22+00:00"
   },
   {
     "id": "rss-dba496ab93527ce905",
