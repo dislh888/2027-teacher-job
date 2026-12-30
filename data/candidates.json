@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-415a28b4a0b7397237",
+    "school": "【招聘动态】2027年上海市黄浦区教育系统教师招聘公告_上观新闻 - 上观",
+    "city": "上海",
+    "district": "待核实",
+    "sector": "待核实",
+    "stage": "待核实",
+    "role": "教师招聘公告（是否含数学岗位待核实）",
+    "places": "未公布",
+    "fit": "D",
+    "license": "尚未核验：请确认2027届身份、专业、教资取得时点及学历要求",
+    "note": "自动检索摘要：【招聘动态】2027年上海市黄浦区教育系统教师招聘公告_上观新闻 上观",
+    "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fYTJCb0JxV3NmZFhyZzlmeDNmYzE4cmRmdzJwYVZZcEpJLVd2NzdBbDhZZTV3SnhHWV9OUkRIaklVUVlPTEZEUUJaUFlBM2diamtyaGU3Z0E?oc=5",
+    "apply": "",
+    "email": "",
+    "phone": "",
+    "date": "2026-12-24",
+    "deadline": "",
+    "method": "仅供发现线索，不代表已核实招聘资格或报名入口；请从原公告寻找正式投递渠道",
+    "source_type": "RSS自动检索·未经人工核验",
+    "discovery_evidence": {
+      "math_in_snippet": false,
+      "city_in_snippet": true,
+      "publication_date_known": true
+    },
+    "origin": "rss",
+    "verified_at": "",
+    "first_seen": "2026-12-30T11:59:18+00:00",
+    "last_seen": "2026-12-30T11:59:18+00:00"
+  },
+  {
     "id": "rss-569112cc8844962ee0",
     "school": "2026年合肥肥西实验高级中学冬季招聘教师48 人公告 - 阜阳师范大学",
     "city": "合肥",
@@ -27,7 +57,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-28T13:22:48+00:00",
-    "last_seen": "2026-12-29T12:46:57+00:00"
+    "last_seen": "2026-12-30T11:59:18+00:00"
   },
   {
     "id": "rss-0f477d54b213461178",
@@ -147,7 +177,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-25T11:38:27+00:00",
-    "last_seen": "2026-12-29T12:46:57+00:00"
+    "last_seen": "2026-12-30T11:59:18+00:00"
   },
   {
     "id": "rss-5512b2dfd0ed439325",
@@ -327,7 +357,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-12-12T19:48:14+00:00",
-    "last_seen": "2026-12-29T12:46:57+00:00"
+    "last_seen": "2026-12-30T11:59:18+00:00"
   },
   {
     "id": "rss-8f6052f7d471c8a305",
@@ -477,7 +507,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-29T10:57:17+00:00",
-    "last_seen": "2026-12-29T12:46:57+00:00"
+    "last_seen": "2026-12-30T11:59:18+00:00"
   },
   {
     "id": "rss-433deec4166016bbf4",
@@ -687,7 +717,7 @@
     "origin": "rss",
     "verified_at": "",
     "first_seen": "2026-10-18T05:45:33+00:00",
-    "last_seen": "2026-12-29T12:46:57+00:00"
+    "last_seen": "2026-12-30T11:59:18+00:00"
   },
   {
     "id": "rss-dba496ab93527ce905",
